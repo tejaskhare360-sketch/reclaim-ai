@@ -1,0 +1,5 @@
+date,description,amount,status,reference,transaction_type,account_debited,beneficiary_credited,merchant_confirmation_received,resolution_status,funds_received_date,domestic_transaction,failure_not_attributable_to_customer
+2026-12-01,UPI transfer,500,FAILED,UPI001,UPI_TRANSFER,true,false,,UNRESOLVED,,true,true
+2026-12-02,UPI merchant payment,1200,FAILED,UPI002,UPI_MERCHANT,true,,false,UNRESOLVED,,true,true
+2026-12-03,UPI payment,750,PENDING,UPI003,UNKNOWN,,,,UNKNOWN,,true,
+2026-12-04,UPI payment,300,REVERSED,UPI004,UNKNOWN,true,,,,,true,
